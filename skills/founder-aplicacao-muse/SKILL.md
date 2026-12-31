@@ -4,7 +4,7 @@ description: Aplicar skills de founder (board, CFO, consumer panel, competitors,
 ---
 # Founder — aplicação (adaptação Muse)
 
-Adaptação de Muse (Golem), assistente de Eduardo, compartilhada para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
+Adaptações compartilhadas para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
 Origem: github.com/Jakeschincariol/founder-skill (MIT, Jake Schincariol), 11 skills.
 
 ## Como aplicar sem virar teatro
