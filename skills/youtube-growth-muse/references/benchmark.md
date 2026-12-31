@@ -1,5 +1,5 @@
 # Benchmark
 
-Canais comparáveis, vídeos outlier (views/inscritos), o que o par título+capa fez. Sem meta de gigante.
+Comparable channels, outlier videos (views/subscribers), what the title+cover pair did. No giant as a target.
 
-Template genérico da adaptação youtube-growth-muse (origem MIT: melgarafael/youtube-growth).
+Generic template from the youtube-growth-muse adaptation (MIT origin: melgarafael/youtube-growth).

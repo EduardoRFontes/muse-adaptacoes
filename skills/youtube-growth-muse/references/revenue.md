@@ -1,5 +1,5 @@
 # Revenue
 
-Painel manual mensal: inscritos, horas, receita por fonte, meta do estágio. Sem número inventado.
+Monthly manual panel: subscribers, hours, revenue by source, the stage's target. No invented numbers.
 
-Template genérico da adaptação youtube-growth-muse (origem MIT: melgarafael/youtube-growth).
+Generic template from the youtube-growth-muse adaptation (MIT origin: melgarafael/youtube-growth).

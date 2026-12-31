@@ -1,5 +1,5 @@
 # Packaging ledger
 
-| Vídeo | Hipótese | Título | Thumbnail (200px ok?) | CTR 7d (n) | Retenção 7d | Veredito | — pré-registrar antes de publicar, fechar na revisão semanal.
+| Video | Hypothesis | Title | Thumbnail (200px ok?) | CTR 7d (n) | Retention 7d | Verdict | — pre-register before publishing, close it in the weekly review.
 
-Template genérico da adaptação youtube-growth-muse (origem MIT: melgarafael/youtube-growth).
+Generic template from the youtube-growth-muse adaptation (MIT origin: melgarafael/youtube-growth).

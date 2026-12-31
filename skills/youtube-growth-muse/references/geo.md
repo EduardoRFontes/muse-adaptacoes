@@ -1,5 +1,5 @@
 # GEO
 
-1ª linha da descrição = o que é + termo buscável; capítulos; tags específicas do vídeo; texto que uma IA possa citar como fonte.
+1st line of the description = what it is + a searchable term; chapters; video-specific tags; text an AI can cite as a source.
 
-Template genérico da adaptação youtube-growth-muse (origem MIT: melgarafael/youtube-growth).
+Generic template from the youtube-growth-muse adaptation (MIT origin: melgarafael/youtube-growth).

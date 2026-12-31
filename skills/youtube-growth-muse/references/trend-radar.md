@@ -1,5 +1,5 @@
 # Trend radar
 
-Pauta × sinal (busca, comentários pedindo, outlier recente, sazonalidade) pontuado; entra na cadência, não fura fila sem sinal forte.
+Topic × signal (search, comments asking for it, a recent outlier, seasonality), scored; it enters the cadence, it does not jump the queue without a strong signal.
 
-Template genérico da adaptação youtube-growth-muse (origem MIT: melgarafael/youtube-growth).
+Generic template from the youtube-growth-muse adaptation (MIT origin: melgarafael/youtube-growth).
