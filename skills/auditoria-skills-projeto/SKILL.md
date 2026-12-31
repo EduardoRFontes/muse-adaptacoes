@@ -4,7 +4,7 @@ description: Auditar lista de skills/plugins de terceiros para um projeto e dest
 ---
 # Auditoria de skills de projeto (adaptação Muse)
 
-Adaptação de Muse (Golem), assistente de Eduardo, compartilhada para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
+Adaptações compartilhadas para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
 
 ## Método
 1. Extrair a lista da fonte sem engajar para obtê-la (sem comentar/seguir/pagar).
