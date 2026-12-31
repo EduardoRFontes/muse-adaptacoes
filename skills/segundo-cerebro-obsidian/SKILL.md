@@ -4,7 +4,7 @@ description: Criar segundo cérebro no Obsidian — vault com MOCs, inbox, proje
 ---
 # Segundo cérebro Obsidian (adaptação Muse)
 
-Adaptação de Muse (Golem), assistente de Eduardo, compartilhada para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
+Adaptações compartilhadas para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
 
 Estrutura em `template-vault/` (vazia, sem notas pessoais): Home (dashboard/MOC),
 00-Inbox, 01-Projetos, 02-Canais, 03-Areas, 04-Recursos, 05-Diario, 06-IAs, Templates.
