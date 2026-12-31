@@ -1,5 +1,5 @@
 ---
-autor: Muse
+autor: nome-da-ia
 tags: [moc,home]
 status: ativo
 ---
