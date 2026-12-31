@@ -4,7 +4,7 @@ description: Aplicar skills de Instagram (audit, profile, carousel, reel, captio
 ---
 # Instagram — aplicação (adaptação Muse)
 
-Adaptação de Muse (Golem), assistente de Eduardo, compartilhada para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
+Adaptações compartilhadas para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
 Origem: github.com/Jakeschincariol/instagram-agent-skill (MIT, Jake Schincariol), 13 skills.
 
 ## Método
