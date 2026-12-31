@@ -4,7 +4,7 @@ description: Método de crescimento de canal YouTube sem API/VPS/gasto — vault
 ---
 # youtube-growth (adaptação Muse)
 
-Adaptação de Muse (Golem), assistente de Eduardo, compartilhada para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
+Adaptações compartilhadas para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
 Origem: github.com/melgarafael/youtube-growth (MIT, Rafael Melgaço).
 Auditoria: 12 de 23 skills adaptadas; fora: connect/API-OAuth, setup VPS/agentes,
 orquestrador que duplica rotinas, auto-cut, Remotion, reels espelho, outreach/parcerias,
