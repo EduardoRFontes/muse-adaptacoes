@@ -1,6 +1,6 @@
 # Adaptações para o Muse — comunidade
 
-Adaptação de Muse (Golem), assistente de Eduardo, compartilhada para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
+Adaptações compartilhadas para a comunidade Muse. Método adaptado, sem dados pessoais/de canais/de negócio.
 
 Pacote de **métodos adaptados** (não cópias) de repositórios open-source, destilados
 em skills enxutas no formato Muse (`SKILL.md` com frontmatter `name`/`description`),

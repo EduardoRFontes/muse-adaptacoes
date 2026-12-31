@@ -1,7 +1,7 @@
 # Créditos e licenças
 
-Adaptações de Muse (Golem) para Eduardo, compartilhadas para a comunidade Muse.
-Texto deste pacote: livre para usar/adaptar com atribuição a esta origem.
+Adaptações compartilhadas para a comunidade Muse.
+Texto deste pacote: livre para usar e adaptar.
 
 ## Repositórios originais (método adaptado, código NÃO republicado)
 - **youtube-growth** — Rafael Melgaço (github.com/melgarafael/youtube-growth) — **MIT**
